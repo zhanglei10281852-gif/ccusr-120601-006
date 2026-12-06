@@ -1,0 +1,76 @@
+{
+  "centre": {
+    "warm_guard_arrives_s": 1570,
+    "control_side_switch_s": 23,
+    "committed_cooler_at": 1570,
+    "previous_shade_centre_lux_upper": 6800
+  },
+  "new_east": {
+    "min_interval_s": 208,
+    "earliest_s": 1250,
+    "must_have_until_s": 1541,
+    "low_other_lux_max_total": 1020000,
+    "light_under_east_setup": [
+      12300,
+      14600
+    ]
+  },
+  "new_west": {
+    "min_interval_s": 216,
+    "earliest_s": 1245,
+    "must_have_until_s": 1550,
+    "low_other_lux_max_total": 1270000,
+    "light_under_west_setup": [
+      11400,
+      14300
+    ]
+  },
+  "two_physical_holds": {
+    "east-only": {
+      "available_s": [
+        1252,
+        1520
+      ],
+      "actual_offset_mm": [
+        4,
+        8
+      ],
+      "reported_boot": 7,
+      "north_eye_witness_s": [
+        1252,
+        1520
+      ],
+      "rest_held_lux": [
+        4700,
+        5400
+      ]
+    },
+    "west-only": {
+      "available_s": [
+        1249,
+        1522
+      ],
+      "actual_offset_mm": [
+        5,
+        8
+      ],
+      "reported_boot": 8,
+      "independent_beam_witness_s": [
+        1249,
+        1522
+      ],
+      "rest_held_lux": [
+        4300,
+        5200
+      ]
+    }
+  },
+  "basic_held_min_is_strict_summed_lux_s": {
+    "east": 1542000,
+    "west": 1665000
+  },
+  "stable_site_fallback_if_unselected": {
+    "east_fill_lux_min": 700,
+    "west_fill_lux_min": 500
+  }
+}
