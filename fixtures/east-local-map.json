@@ -1,0 +1,16 @@
+{
+  "station": "east",
+  "source": "plot-east.pgm",
+  "sha256": "712c40a5d3df8bb2d11de248f49307da3ed4eb25caa4c910f010cd058e08287c",
+  "orientation": "east",
+  "bed": "seedlings-E38",
+  "boundary": [
+    141,
+    230
+  ],
+  "rack_time": [
+    1978,
+    2050
+  ],
+  "holder": "bench-E8"
+}

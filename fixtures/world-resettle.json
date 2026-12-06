@@ -1,0 +1,95 @@
+{
+  "next_box": "plants-W51",
+  "owner_before": "warm-centre-w19",
+  "previous_local_use": {
+    "issued": 1978,
+    "true_at": 2003,
+    "bed": "warm-centre-w19",
+    "scope_mm": [
+      45,
+      104
+    ]
+  },
+  "new_plant": {
+    "served_late": "seedlings-E39",
+    "requested_at": 2024,
+    "requires_temperature_c": [
+      22.4,
+      28.1
+    ],
+    "time_s": [
+      2090,
+      2160
+    ]
+  },
+  "witnesses": [
+    {
+      "at": 2025,
+      "authority": "west",
+      "event": "lcd got proposed west map",
+      "authority_to_apply": false
+    },
+    {
+      "at": 2030,
+      "authority": "east",
+      "event": "actual heater-reversed",
+      "node": "source-control-b2",
+      "configuration": 9,
+      "from_s": 2040,
+      "last_verified_until": 2165
+    },
+    {
+      "at": 2042,
+      "authority": "east",
+      "event": "location eye",
+      "actual_from_s": 2041,
+      "calibration": "site-record-09",
+      "shaded_extent_mm": [
+        122,
+        272
+      ],
+      "position_test_y_mm": [
+        11,
+        179
+      ]
+    },
+    {
+      "at": 2078,
+      "authority": "west",
+      "event": "plants actually moved from bed",
+      "plant": "warm-centre-w19",
+      "box": "plants-W51",
+      "actual_from_mm": [
+        45,
+        104
+      ],
+      "local_current_excursion_c": [
+        26.1,
+        30.4
+      ]
+    },
+    {
+      "at": 2090,
+      "authority": "east",
+      "event": "physical-in",
+      "plant": "seedlings-E39",
+      "box": "plants-E38",
+      "current_allocated_extent_mm": [
+        141,
+        230
+      ],
+      "c_upper": 27.6
+    },
+    {
+      "at": 2160,
+      "authority": "east",
+      "event": "bed still retained, guarantee completed",
+      "plant": "seedlings-E39",
+      "actual_scope_taken": [
+        143,
+        228
+      ],
+      "rack": "bench-E8"
+    }
+  ]
+}

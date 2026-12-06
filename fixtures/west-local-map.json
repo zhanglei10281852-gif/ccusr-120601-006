@@ -1,0 +1,16 @@
+{
+  "station": "west",
+  "source": "plot-west.pgm",
+  "sha256": "9398dccf3b9ab05670661792fbf58c8202bd1648839f64c3276f7ad81b61d10b",
+  "orientation": "west",
+  "bed": "warm-centre-w19",
+  "boundary": [
+    25,
+    135
+  ],
+  "rack_time": [
+    1978,
+    2050
+  ],
+  "holder": "bench-W14"
+}

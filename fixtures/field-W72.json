@@ -1,0 +1,180 @@
+{
+  "common_time_s": [
+    1758,
+    1880
+  ],
+  "actual_nursery_floor_grid_mm": [
+    [
+      0,
+      0
+    ],
+    [
+      800,
+      0
+    ],
+    [
+      0,
+      500
+    ]
+  ],
+  "registered_spreaders": [
+    {
+      "id": "top-slit-W1",
+      "adopted_reel": "shade-V38",
+      "after_s": 1774,
+      "piece_mm": [
+        [
+          134,
+          82
+        ],
+        [
+          188,
+          91
+        ],
+        [
+          212,
+          130
+        ],
+        [
+          127,
+          151
+        ]
+      ],
+      "plane_height_mm": [
+        3220,
+        3250
+      ]
+    },
+    {
+      "id": "bottom-mesh-D4",
+      "adopted_reel": "shade-V38",
+      "after_s": 1778,
+      "piece_mm": [
+        [
+          169,
+          96
+        ],
+        [
+          214,
+          77
+        ],
+        [
+          248,
+          120
+        ],
+        [
+          228,
+          154
+        ]
+      ],
+      "plane_height_mm": [
+        2811,
+        2840
+      ]
+    }
+  ],
+  "local_case_witnesses": [
+    {
+      "name": "zone_W93/first term",
+      "airflow_boot": 8,
+      "first_seen_s": [
+        1776,
+        1778
+      ],
+      "last_covered_s": [
+        1836,
+        1839
+      ],
+      "host_end": "root",
+      "known_mask_section_mm": [
+        143,
+        229
+      ],
+      "c_limit_certified": [
+        26.7,
+        27.9
+      ],
+      "rh_pct": [
+        54.1,
+        57.2
+      ],
+      "physical_pipe": "root-west-22"
+    },
+    {
+      "name": "zone_W93/next term",
+      "airflow_boot": 9,
+      "first_seen_s": [
+        1833,
+        1835
+      ],
+      "last_covered_s": [
+        1878,
+        1880
+      ],
+      "host_end": "root",
+      "known_mask_section_mm": [
+        153,
+        209
+      ],
+      "c_limit_certified": [
+        26.6,
+        27.8
+      ],
+      "physical_pipe": "root-west-23",
+      "actually_replugged_at_s": 1828
+    }
+  ],
+  "independent_local_status": [
+    {
+      "side": "west",
+      "at": 1778,
+      "source": "bed-touch",
+      "plant": "new-grow-W92",
+      "cold_range_mm": [
+        143,
+        229
+      ]
+    },
+    {
+      "side": "west",
+      "at": 1832,
+      "source": "bed-clear",
+      "plant": "new-grow-W92",
+      "closed_historical_holding": true
+    },
+    {
+      "side": "west",
+      "at": 1836,
+      "source": "bed-touch",
+      "plant": "far-W72",
+      "cold_range_mm": [
+        160,
+        200
+      ],
+      "requires_until": 1870
+    },
+    {
+      "side": "east",
+      "at": 1850,
+      "source": "old-plot-held",
+      "plant": "bed-olive-22",
+      "same_old_scope_mm": [
+        141,
+        230
+      ]
+    }
+  ],
+  "endogenous_conflict": {
+    "full_current_map_mm": [
+      128,
+      248
+    ],
+    "west_received_at_s": 1831,
+    "west_actual_chunk_mm": [
+      153,
+      209
+    ],
+    "east_current_packet_incomplete": true,
+    "east_previous_rack_map_file": "east-local-map.json"
+  }
+}
