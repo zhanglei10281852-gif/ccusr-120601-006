@@ -72,5 +72,47 @@
   "stable_site_fallback_if_unselected": {
     "east_fill_lux_min": 700,
     "west_fill_lux_min": 500
+  },
+  "closed_and_turning_measured_lux_min": {
+    "east": 4450,
+    "west": 4750,
+    "geometry": "auxiliary independent lamps under physically confirmed intermediate shade",
+    "cover_common_from_s": 1200,
+    "cover_common_until_s": 1570
+  },
+  "local_drive_clock_map": {
+    "east": {
+      "boot": 4,
+      "local": [
+        1700,
+        1704
+      ],
+      "common_s": [
+        1210,
+        1214
+      ]
+    },
+    "west": {
+      "boot": 7,
+      "local": [
+        1700,
+        1705
+      ],
+      "common_s": [
+        1211,
+        1216
+      ]
+    },
+    "west_after_switch": {
+      "boot": 8,
+      "local": [
+        1743,
+        1748
+      ],
+      "common_s": [
+        1610,
+        1615
+      ]
+    }
   }
 }
