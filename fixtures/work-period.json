@@ -1,0 +1,98 @@
+{
+  "timeline": {
+    "study_from_s": 1200,
+    "cooler_physically_arrives_at_s": 1570,
+    "latest_local_use_s": 1550
+  },
+  "centre": {
+    "already_occupied": "bed-olive-22",
+    "global_max_luxs_before_cooling": 3350000,
+    "max_temp_c": 31
+  },
+  "legal_positions": {
+    "east-only": {
+      "centre_lux": [
+        3800,
+        6800
+      ],
+      "east_lux": [
+        12300,
+        14600
+      ],
+      "west_lux": [
+        4700,
+        5400
+      ],
+      "centre_c": [
+        26,
+        29
+      ]
+    },
+    "west-only": {
+      "centre_lux": [
+        5100,
+        8700
+      ],
+      "east_lux": [
+        4300,
+        5200
+      ],
+      "west_lux": [
+        11400,
+        14300
+      ],
+      "centre_c": [
+        25,
+        30
+      ]
+    },
+    "wide": {
+      "centre_lux": [
+        10900,
+        12000
+      ],
+      "east_lux": [
+        12200,
+        14800
+      ],
+      "west_lux": [
+        11400,
+        14400
+      ],
+      "centre_c": [
+        31.1,
+        32.6
+      ]
+    }
+  },
+  "beds": {
+    "east": {
+      "must_keep": "propagation-Q",
+      "minimum_lux": 4200,
+      "expanded_min_lux": 12000,
+      "new_lot": "variety-4E"
+    },
+    "west": {
+      "must_keep": "handover-G",
+      "minimum_lux": 4600,
+      "expanded_min_lux": 11000,
+      "new_lot": "variety-8W"
+    }
+  },
+  "old_local_east_min_lux": 4500,
+  "old_local_west_min_lux": 4800,
+  "geo_bed_mm": {
+    "centre": [
+      120,
+      185
+    ],
+    "east": [
+      19,
+      62
+    ],
+    "west": [
+      240,
+      289
+    ]
+  }
+}

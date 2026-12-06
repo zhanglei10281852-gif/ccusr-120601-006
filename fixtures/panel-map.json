@@ -1,0 +1,32 @@
+{
+  "shade-east": {
+    "boot": 6,
+    "revision": 42,
+    "trace": "light.bin",
+    "controls": {
+      "stop": [
+        "closed",
+        "east-only",
+        "wide"
+      ]
+    },
+    "initial": "closed",
+    "failsafe": "closed",
+    "first": "adopt-before-drop"
+  },
+  "shade-west": {
+    "boot": 7,
+    "revision": 43,
+    "trace": "light.bin",
+    "controls": {
+      "place": [
+        "closed",
+        "west-only",
+        "wide"
+      ]
+    },
+    "initial": "closed",
+    "failsafe": "closed",
+    "first": "boot-before-adoption"
+  }
+}

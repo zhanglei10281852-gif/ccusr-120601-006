@@ -1,0 +1,4 @@
+{"at": 1452, "event": "new-drive-adopted", "local_position_code": 5, "drive_boot": 8, "wired_half": "west"}
+{"at": 1461, "event": "old-contact-duplicate", "actual_time": 1208, "local_position_code": 5, "drive_boot": 7, "wired_half": "east"}
+{"at": 1485, "event": "actual-bed-registration", "bed": "bed-olive-22", "planter": "operator-8", "shade": "central"}
+{"at": 1570, "event": "physical-cooler", "asset": "quiet-3", "mounted": true, "outlet": "central"}

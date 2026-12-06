@@ -1,0 +1,35 @@
+{
+  "bed-office": {
+    "path": "/bed-in",
+    "identities": [
+      "bed",
+      "variety"
+    ],
+    "quantities": [
+      "temperature_c"
+    ],
+    "route": [
+      "purpose",
+      "propagation"
+    ],
+    "interval": [
+      "since_s",
+      "until_s"
+    ]
+  },
+  "climate-shop": {
+    "path": "/cooling",
+    "identities": [
+      "pipe",
+      "mount"
+    ],
+    "quantities": [
+      "flow_l_s"
+    ],
+    "route": [
+      "source",
+      "cooler-local"
+    ],
+    "interval": []
+  }
+}
