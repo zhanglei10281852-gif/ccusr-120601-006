@@ -1,0 +1,135 @@
+{
+  "operating_round": "growth-week-12b",
+  "control_time_s": "both converted from independent local uptime",
+  "placements": {
+    "earlier_olive": "bed-centre-q11",
+    "next_grow": "bed-west-W93",
+    "alternate": "low-shadow-G12"
+  },
+  "physical_before": [
+    {
+      "time_s": [
+        1695,
+        1702
+      ],
+      "maybe_wet_curtain": "closed",
+      "from": "east-drive F8",
+      "local_is_old": true
+    },
+    {
+      "time_s": [
+        1713,
+        1717
+      ],
+      "airflow": "west-plenum-to-centre",
+      "relative_humidity_pct": [
+        61,
+        65
+      ],
+      "exhaust_c": [
+        28.1,
+        29.0
+      ],
+      "witness": "canopy/floor-22",
+      "observed_grid": [
+        18,
+        21
+      ]
+    },
+    {
+      "time_s": [
+        1735,
+        1742
+      ],
+      "airflow": "west-plenum-to-west",
+      "relative_humidity_pct": [
+        54,
+        60
+      ],
+      "exhaust_c": [
+        26.7,
+        27.4
+      ],
+      "witness": "root/floor-17",
+      "observed_grid": [
+        52,
+        68
+      ]
+    }
+  ],
+  "operations": [
+    {
+      "time_s": 1754,
+      "event": "on-bed-detector",
+      "room": "west",
+      "plant": "bed-cold-A2",
+      "actual_on": "low-shadow-G12",
+      "needs_c_window": [
+        24,
+        28
+      ],
+      "time_at": 1758
+    },
+    {
+      "time_s": 1766,
+      "event": "pending air shutter",
+      "actual_position": false,
+      "mark": "west-V38",
+      "physical_shutter_ceiling": 32
+    },
+    {
+      "time_s": 1774,
+      "event": "distinct actual reset",
+      "position_register": 5,
+      "operator": "w-38",
+      "new_air_pipe": "root-west-22",
+      "local_calibration": "V38-root-west"
+    },
+    {
+      "time_s": 1778,
+      "event": "new-bed-actual",
+      "lot": "new-grow-W92",
+      "actual_bed": "bed-west-W93",
+      "cold_from": 1778,
+      "cold_until": 1835
+    },
+    {
+      "time_s": 1782,
+      "event": "old-bed-retains",
+      "lot": "bed-olive-22",
+      "still_can_continue_at": "bed-centre-q11",
+      "heat_interval_s": [
+        1782,
+        1835
+      ],
+      "c": [
+        27.0,
+        29.4
+      ]
+    },
+    {
+      "time_s": 1814,
+      "event": "cold sample proof",
+      "lot": "new-grow-W92",
+      "physical_zone": "bed-west-W93",
+      "temp_c": [
+        26.8,
+        27.7
+      ],
+      "rh_pct": [
+        54.4,
+        57.2
+      ]
+    }
+  ],
+  "goal_after": {
+    "next_lot": "far-W72",
+    "counterpart_panel": "root",
+    "actually_needs_local_slice_s": [
+      1836,
+      1870
+    ],
+    "local_shade_uses_world_area": "main-side-M38",
+    "held_bed_boundaries_do_not_change": true
+  }
+}
