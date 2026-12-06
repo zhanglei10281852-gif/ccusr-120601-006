@@ -1,0 +1,130 @@
+{
+  "scope_after_new_map": "beds-E39",
+  "new_received_lot": "seedling-D27",
+  "old_chart_scope_mm": [
+    45,
+    104
+  ],
+  "two_coefficients": {
+    "D27-side": {
+      "diffuse_fraction": [
+        0.95,
+        1.01
+      ],
+      "direct_alpha": [
+        0.78,
+        0.84
+      ]
+    },
+    "D27-lattice": {
+      "diffuse_fraction": [
+        0.97,
+        1.03
+      ],
+      "direct_alpha": [
+        0.29,
+        0.35
+      ]
+    }
+  },
+  "actual_install_and_clocks": [
+    {
+      "side": "lattice",
+      "boot": 5,
+      "at": 2270,
+      "axis_from_mm": [
+        45,
+        112
+      ],
+      "actual_marker": "D27-A"
+    },
+    {
+      "side": "open",
+      "boot": 11,
+      "at": 2280,
+      "axis_from_mm": [
+        46,
+        114
+      ],
+      "actual_marker": "D27-A"
+    }
+  ],
+  "raw_obs_common_s": [
+    {
+      "side": "lattice",
+      "boot": 5,
+      "from_s": [
+        2290,
+        2292
+      ],
+      "until_s": [
+        2355,
+        2359
+      ],
+      "total_lux_bounds": [
+        3850,
+        4100
+      ],
+      "same_witness": "D27-A"
+    },
+    {
+      "side": "open",
+      "boot": 11,
+      "from_s": [
+        2294,
+        2296
+      ],
+      "until_s": [
+        2350,
+        2352
+      ],
+      "total_lux_bounds": [
+        5800,
+        6130
+      ],
+      "same_witness": "D27-A"
+    },
+    {
+      "side": "open",
+      "boot": 10,
+      "from_s": [
+        2300,
+        2301
+      ],
+      "until_s": [
+        2356,
+        2360
+      ],
+      "total_lux_bounds": [
+        4800,
+        5000
+      ],
+      "same_witness": "old-D27-A"
+    }
+  ],
+  "allowance": {
+    "min_lux_s_direct": 130000,
+    "temp_c": [
+      23.2,
+      27.8
+    ],
+    "cold_real_window_s": [
+      2293,
+      2360
+    ],
+    "transfer_must_finish_by": 2350,
+    "min_common_duration_s": 45
+  },
+  "actual_result": {
+    "site": "east",
+    "new_bed": "bed-D27",
+    "physically_registered_at": 2303,
+    "independent_receipt_at": 2347,
+    "plant_scope_mm": [
+      51,
+      100
+    ],
+    "current_plot_epoch": "D27-A",
+    "old_west_scope_reference": "west-local-map"
+  }
+}

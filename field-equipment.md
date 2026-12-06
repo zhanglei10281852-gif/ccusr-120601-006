@@ -13,3 +13,6 @@ node airflow.mjs canopy 0（或 root）运行独立通风端。TCP 请求18字�
 午班的两笔旧备苗承诺适用 same-shift-site-records.json 中的累计光量。旧面板的瞬时下限针对拟新增的同类处理，不是这两笔约定的再次限制。换帘报告中 reported_boot 是独立限位眼的试验代次，不是新驱动的协议代次。
 
 node cooler-hose.mjs moving-crate 0 日志 与 east-inlet 分别保管回水槽。GET /water-end 查当地，POST 带 boot、when、event。attach 要实际 pipe、bin 和 clamp=all-tight；sample 带该管、箱、实测 flow_l_s、in_c、out_c 和现场 photo；detach 带 bin 及 clamp=fully-open。有效的冷量所对应区域和另一侧接到的真苗箱须通过应用证明；装置只是接合和温流读端。fixtures/hose-handoff.json 给真实过渡的热容、时限和同苗箱在两端的采用。
+
+
+node dual-light.mjs lattice 0（或 open）独立启动方向照度表。16字节小端请求，从0x1d35、动作u8（1实际采样、2重新安装）、保留、事务及探测栅格各u16、方向十分之一度i16、直射校验及背景校验各u16、现场基准码u16。回40字节，0x351d、侧别及启动代u8、事务和栅格号u16、方向i16、本地毫秒u32、基准码u16，然后5组照度lux u16与同位置接点温度十分之一度i16，尾部CRC32 IEEE。原生返回受本地朝向和面向的两个分量共同影响，只有认证的同轴对时和独立相位才能保守推证。

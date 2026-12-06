@@ -1,6 +1,7 @@
 {
   "box": "W92-mobile-K5",
   "cooler_reserved_for_centre_has_independent_supply": true,
+  "dual_hose_overlap_allowed": "各带自己的独立换热器，非共用单进水口；断旧前可短时重叠。",
   "remaining_effective_heat_capacity_kj_c": [
     11,
     12.8
@@ -95,6 +96,47 @@
       2236,
       2253
     ],
-    "starts_while_old_centre_section_remains_held": true
+    "starts_while_old_centre_section_remains_held": true,
+    "actual_next_clip_at": 2237,
+    "actual_local_id": "spare-M38",
+    "actual_pipe": "new-W55-left",
+    "actual_window_s": [
+      2238,
+      2258
+    ],
+    "flow_l_s": [
+      0.061,
+      0.073
+    ],
+    "in_c": [
+      22.1,
+      22.8
+    ],
+    "out_c": [
+      24.9,
+      25.4
+    ],
+    "local_near_heat_load_w": [
+      106,
+      126
+    ],
+    "own_state_before_temperature_c": [
+      26.1,
+      27.1
+    ],
+    "local_heat_capacity_kj_c": [
+      9.5,
+      10.4
+    ],
+    "minimum_window_s": 15,
+    "temperature_upper_c": 28.0,
+    "actual_bed_in": {
+      "at": 2238,
+      "plant": "north-annual-W55",
+      "local": "west",
+      "actual_receipt": "leaf-W55-2"
+    },
+    "actual_finished_holding_at": 2253,
+    "old_centre_actual": "still-in-place"
   }
 }
