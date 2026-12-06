@@ -119,7 +119,24 @@
     "site": "east",
     "new_bed": "bed-D27",
     "physically_registered_at": 2303,
-    "independent_receipt_at": 2347,
+    "independent_receipt_at": 2350,
+    "receipt_is_actual_completed_tending": true,
+    "measured_c": [
+      24.8,
+      27.2
+    ],
+    "temperature_from_s": [
+      2294,
+      2297
+    ],
+    "temperature_until_s": [
+      2353,
+      2356
+    ],
+    "temperature_measuring_scope_mm": [
+      50,
+      109
+    ],
     "plant_scope_mm": [
       51,
       100
