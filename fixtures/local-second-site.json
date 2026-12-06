@@ -1,0 +1,113 @@
+{
+  "updated_solar_map": "shade-V38",
+  "projected_from_ground_grid_m": [
+    [
+      0,
+      0
+    ],
+    [
+      8,
+      0
+    ],
+    [
+      0,
+      13
+    ]
+  ],
+  "belt_top_height_m": [
+    3.2,
+    3.4
+  ],
+  "belt_bottom_height_m": [
+    2.7,
+    2.9
+  ],
+  "sun_east_azimuth_deg": [
+    41,
+    45
+  ],
+  "sun_elevation_deg": [
+    24,
+    27
+  ],
+  "level_ground_mm": [
+    3,
+    7
+  ],
+  "actual_platforms_m": {
+    "bed-west-W93": [
+      [
+        4.0,
+        5.2
+      ],
+      [
+        6,
+        5.2
+      ],
+      [
+        6,
+        7.3
+      ],
+      [
+        4,
+        7.3
+      ]
+    ],
+    "bed-centre-q11": [
+      [
+        1,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        1,
+        4
+      ]
+    ]
+  },
+  "scene": [
+    {
+      "actual_at": 1632,
+      "side": "west",
+      "boot": 8,
+      "local_plc_code": 5,
+      "adopted": "partial-hold",
+      "fringe_m": [
+        0.18,
+        0.24
+      ],
+      "bin_sha": "west-frame-4E"
+    },
+    {
+      "actual_at": 1644,
+      "side": "east",
+      "boot": 9,
+      "local_plc_code": 5,
+      "adopted": "other-reach",
+      "fringe_m": [
+        0.43,
+        0.57
+      ],
+      "bin_sha": "east-frame-9Q"
+    },
+    {
+      "actual_at": 1778,
+      "order": "new-grow-W92",
+      "plants_actually_in": "bed-west-W93",
+      "stable_section": "west"
+    },
+    {
+      "actual_at": 1853,
+      "order": "older-q11",
+      "plants_still_in": "bed-centre-q11",
+      "required_minimum_luxs": 183000
+    }
+  ]
+}
