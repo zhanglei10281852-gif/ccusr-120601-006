@@ -69,6 +69,18 @@
       ]
     },
     {
+      "at": 2088,
+      "authority": "east",
+      "event": "actual-current-map-adopted",
+      "file": "east-newe39.json",
+      "physical_local_anchor": "site-record-09",
+      "orientation": "east",
+      "only_genuine_extent_mm": [
+        130,
+        240
+      ]
+    },
+    {
       "at": 2090,
       "authority": "east",
       "event": "physical-in",
@@ -78,7 +90,19 @@
         141,
         230
       ],
-      "c_upper": 27.6
+      "temperature_bounds_c": [
+        23.1,
+        27.6
+      ],
+      "physically_certified_from_s": [
+        2089,
+        2090
+      ],
+      "physically_certified_until_s": [
+        2165,
+        2169
+      ],
+      "source": "east fan bar-14"
     },
     {
       "at": 2160,

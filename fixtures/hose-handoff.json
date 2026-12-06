@@ -1,0 +1,100 @@
+{
+  "box": "W92-mobile-K5",
+  "cooler_reserved_for_centre_has_independent_supply": true,
+  "remaining_effective_heat_capacity_kj_c": [
+    11,
+    12.8
+  ],
+  "allowed_air_temperature_c": [
+    23.1,
+    28.0
+  ],
+  "measured_box_at_start_c": [
+    26.7,
+    27.4
+  ],
+  "fixed_load_power_w": [
+    108,
+    154
+  ],
+  "continuity_mode_requires_local_cooling_through_s": 2240,
+  "history": [
+    {
+      "at": 2202,
+      "unit": "moving-crate",
+      "actual_pipe": "WT-14",
+      "boot": 8,
+      "bin": "W92-mobile-K5",
+      "attached": true,
+      "through_s": 2230,
+      "flow_l_s": [
+        0.04,
+        0.055
+      ],
+      "in_c": [
+        23,
+        24
+      ],
+      "out_c": [
+        24.4,
+        25.1
+      ]
+    },
+    {
+      "at": 2227,
+      "unit": "east-inlet",
+      "actual_pipe": "W-lower-5",
+      "boot": 9,
+      "bin": "W92-mobile-K5",
+      "attached": false,
+      "recorded_as_plan_only": true
+    },
+    {
+      "at": 2229,
+      "unit": "east-inlet",
+      "actual_pipe": "W-lower-5",
+      "boot": 9,
+      "bin": "W92-mobile-K5",
+      "attached": true,
+      "through_s": 2255,
+      "flow_l_s": [
+        0.063,
+        0.081
+      ],
+      "in_c": [
+        22.8,
+        23.1
+      ],
+      "out_c": [
+        24.4,
+        24.9
+      ]
+    },
+    {
+      "at": 2234,
+      "unit": "east local-bed",
+      "fact": "real-in",
+      "bin": "W92-mobile-K5",
+      "recorded_scope_mm": [
+        160,
+        198
+      ]
+    },
+    {
+      "at": 2236,
+      "unit": "moving-crate",
+      "event": "detach",
+      "physical_valve_open": true,
+      "now_available_as": "spare-M38"
+    }
+  ],
+  "effect_after": {
+    "new_plants": "north-annual-W55",
+    "real_witness": "rack-mouth-north-2",
+    "forward_clock": [
+      2236,
+      2253
+    ],
+    "starts_while_old_centre_section_remains_held": true
+  }
+}

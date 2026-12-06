@@ -82,8 +82,8 @@
         1778
       ],
       "last_covered_s": [
-        1836,
-        1839
+        1828,
+        1830
       ],
       "host_end": "root",
       "known_mask_section_mm": [
@@ -99,6 +99,29 @@
         57.2
       ],
       "physical_pipe": "root-west-22"
+    },
+    {
+      "name": "moving old box term",
+      "airflow_boot": 2,
+      "first_seen_s": [
+        1826,
+        1828
+      ],
+      "last_covered_s": [
+        1837,
+        1838
+      ],
+      "host_end": "portable-water-14",
+      "independent_reservoir_id": "W92-mobile-K5",
+      "known_mask_section_mm": [
+        143,
+        229
+      ],
+      "c_limit_certified": [
+        26.8,
+        27.9
+      ],
+      "physical_box_clip": "old-W92"
     },
     {
       "name": "zone_W93/next term",
@@ -140,7 +163,10 @@
       "at": 1832,
       "source": "bed-clear",
       "plant": "new-grow-W92",
-      "closed_historical_holding": true
+      "closed_historical_holding": true,
+      "actual_destination": "transfer-sill-G12",
+      "real_portable_water_clip": "old-W92",
+      "onward_until_s": 1835
     },
     {
       "side": "west",

@@ -9,3 +9,7 @@ node bed-witness.mjs west 0（或 east）是独立苗床端。GET /local-bed 读
 node airflow.mjs canopy 0（或 root）运行独立通风端。TCP 请求18字节大端，0x7853、操作 u8、方向档 u8、请求号 u16、本机秒 u32、当时启动代 u16、入口湿度千分位 u16、入口温度十分之一度 i16、现场栅格 u16。操作1读取，2计划，3现场重启，4更新现场钟。响应0x5378、设备端和采用档位各u8、本机启动/事务各 u16、时标u32、实际出风温度i16、湿度/通风量/栅格各u16、仍待办旗u8、CRC32 IEEE。现场出风范围和苗床接管的真实窗口分开，已打开帘子也不一定能立刻移苗。
 
 外站原图可用 node local-grid.mjs fixtures/west-local-map.json west 读原收件。来件引用的图文件、摘要、站、原朝向、床区半开毫米边和实际架入口时段均请按原值读取。最新苗箱与凉机各自真实接入时点必须来自同一区域的独立设备；新图透传到另一个园区不能改变旧图和旧领用记录。
+
+午班的两笔旧备苗承诺适用 same-shift-site-records.json 中的累计光量。旧面板的瞬时下限针对拟新增的同类处理，不是这两笔约定的再次限制。换帘报告中 reported_boot 是独立限位眼的试验代次，不是新驱动的协议代次。
+
+node cooler-hose.mjs moving-crate 0 日志 与 east-inlet 分别保管回水槽。GET /water-end 查当地，POST 带 boot、when、event。attach 要实际 pipe、bin 和 clamp=all-tight；sample 带该管、箱、实测 flow_l_s、in_c、out_c 和现场 photo；detach 带 bin 及 clamp=fully-open。有效的冷量所对应区域和另一侧接到的真苗箱须通过应用证明；装置只是接合和温流读端。fixtures/hose-handoff.json 给真实过渡的热容、时限和同苗箱在两端的采用。
